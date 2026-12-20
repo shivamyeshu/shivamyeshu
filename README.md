@@ -1,27 +1,19 @@
+# Hey, I'm Shivam 👋
 
-## < Hello, I'm Shivam /> 
-I'm a Computer Science and Engineering student from Delhi, India, passionate about web development, IOT, AI and exploring new technologies.
-- living in 2030 with ideas.
+**AI Engineer | Full-Stack Developer**
 
-### 🚀 Technical Stack
-- **Languages**: C++, JavaScript
-- **Web Development**: React.js, Next.js, Express, Node.js , Electron
-- **Database**: MySQL, MongoDB, convex, vector
-- **Tools**: Postman, Github, AWS , Docker
+I build AI-powered applications, intelligent automation systems, and scalable web products.
 
-### 📈 GitHub Stats
-  <div style="flex: 1; min-width: 300px; display: flex; align-items: center; justify-content: center;">
+### Tech Stack
+Python · JavaScript · TypeScript · React · Next.js · Node.js · Django · Express · PostgreSQL · MongoDB · Redis · Docker · AWS · Supabase
 
+### Experience
+- Data Science Intern - Publicis Sapient
+- ASDE Intern - KOMP Global
 
+### Open to Work
+Available for freelance projects, contract development, and collaborations.
 
+**Have an idea? Let's build it together.**
 
-![](https://github-readme-streak-stats-eight.vercel.app/?user=shivamyeshu&theme=radical)
-
-![Profile Views](https://komarev.com/ghpvc/?username=shivamyeshu&label=Profile%20views&color=0e75b6&style=flat)
-
-
-  </div>
-</div>
-
-Feel free to check out my projects and get in touch!
-Happy coding! </>
+[LinkedIn](https://www.linkedin.com/in/shivam-yeshu/) · [GitHub](https://github.com/shivamyeshu)
